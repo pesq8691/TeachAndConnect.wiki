@@ -11,3 +11,6 @@ Branching will be practiced for practical purposes. Whenever the code is to be t
 
 ### Lo-Fi Mock Up
 <a href="http://tinypic.com?ref=qy76l2" target="_blank"><img src="http://i61.tinypic.com/qy76l2.jpg" border="0" alt="Image and video hosting by TinyPic"></a> 
+
+### Class Diagram
+<a href="http://tinypic.com?ref=spufwo" target="_blank"><img src="http://i59.tinypic.com/spufwo.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
